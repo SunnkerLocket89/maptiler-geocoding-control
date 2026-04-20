@@ -107,7 +107,7 @@
   "devDependencies": {
     "@maptiler/sdk": "^3.0.1",
     "@sveltejs/package": "^2.3.9",
-    "@sveltejs/vite-plugin-svelte": "^3.1.2",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "@tsconfig/svelte": "^5.0.4",
     "@types/geojson": "^7946.0.16",
     "@types/leaflet": "^1.9.16",
@@ -131,7 +131,7 @@
     "react-dom": "^19.0.0",
     "replace-in-file": "^8.3.0",
     "sass": "^1.83.4",
-    "svelte": "^4.2.19",
+    "svelte": "^5.55.4",
     "svelte-check": "^4.1.4",
     "svelte-preprocess": "^6.0.3",
     "tslib": "^2.8.1",
